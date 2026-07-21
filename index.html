@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="data:," />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Echoes</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="viewport"></canvas>
+    </div>
+    <!-- Classic script (no type="module") so this runs directly over file://
+         with no dev server and no build step — everything (Three.js, every
+         postprocessing/shader addon it uses, and the entire game) is bundled
+         into this one self-executing file. -->
+    <script src="echoes.bundle.js"></script>
+  </body>
+</html>
